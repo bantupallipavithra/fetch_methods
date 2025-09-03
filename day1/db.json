@@ -1,0 +1,10 @@
+{
+  "students": [
+    { "id": 1, "name": "Cherry", "age": 20 },
+    { "id": 2, "name": "Pavithra", "age": 21 }
+  ],
+  "courses": [
+    { "id": 1, "title": "Java" },
+    { "id": 2, "title": "JavaScript" }
+  ]
+} 
